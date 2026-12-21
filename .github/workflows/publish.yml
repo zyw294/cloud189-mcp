@@ -1,9 +1,5 @@
 name: publish
 
-# 用 npm Trusted Publishing（OIDC）发布：不需要任何长期 token，
-# 也就不存在过期/续期。首次发布前在 npm 包设置里把本仓库加为 trusted publisher：
-# https://www.npmjs.com/package/cloud189-mcp/access
-
 on:
   release:
     types: [published]
@@ -22,7 +18,5 @@ jobs:
         with:
           node-version: '20'
           registry-url: 'https://registry.npmjs.org'
-      - name: Upgrade npm (OIDC trusted publishing needs >= 11.5)
-        run: npm install -g npm@latest
-      - name: Publish
-        run: npm publish --access public
+      - run: npm install -g npm@11
+      - run: npm publish --access public
