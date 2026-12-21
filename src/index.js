@@ -37,7 +37,7 @@ if (args.help) {
       '可指向 cloud189-sync 现有的 .c189_session.json 以直接复用扫码登录态。',
       '',
       '工具: cloud189_list / cloud189_search / cloud189_download_link /',
-      '      cloud189_upload / cloud189_mkdir / cloud189_quota',
+      '      cloud189_upload / cloud189_mkdir / cloud189_quota / cloud189_status',
     ].join('\n') + '\n'
   );
   process.exit(0);
