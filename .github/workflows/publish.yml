@@ -23,6 +23,8 @@ jobs:
           node-version: '20'
           registry-url: 'https://registry.npmjs.org'
       - name: Upgrade npm (OIDC trusted publishing needs >= 11.5)
-        run: npm install -g npm@latest
+        run: npm install -g npm@11
+      - name: Test
+        run: npm test
       - name: Publish
         run: npm publish --access public
